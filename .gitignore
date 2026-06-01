@@ -1,0 +1,17 @@
+bin/
+obj/
+TestResults/
+.vs/
+.idea/
+
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+*.db
+*.db-shm
+*.db-wal
+
+.DS_Store
